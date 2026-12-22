@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dendritic-local-learning"
+version = "1.0.0"
+description = "Local learning in recurrent neural networks with dendritic gating"
+authors = [{name = "Mattia Scardecchia"}, {name = "Riccardo Zecchina"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE.md"}
+dependencies = ["jax>=0.4.38", "numpy>=1.26", "datasets[vision]>=4.0"]
+
+[project.scripts]
+dendritic-train = "dendritic_local_learning.train:main"
+
+[project.urls]
+Repository = "https://github.com/mattia-scardecchia/dendritic-local-learning"
+
+[tool.setuptools]
+packages = ["dendritic_local_learning"]
+package-dir = { dendritic_local_learning = "src" }

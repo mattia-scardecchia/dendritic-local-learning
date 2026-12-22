@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the paper below."
+title: Dendritic local learning
+version: 1.0.0
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/mattia-scardecchia/dendritic-local-learning"
+authors:
+  - family-names: Scardecchia
+    given-names: Mattia
+  - family-names: Zecchina
+    given-names: Riccardo
+preferred-citation:
+  type: article
+  title: Dendritic gating and persistent activity enable local learning in recurrent neural networks
+  authors:
+    - family-names: Scardecchia
+      given-names: Mattia
+    - family-names: Zecchina
+      given-names: Riccardo
+  year: 2026
+  status: preprint
+  url: "https://arxiv.org/abs/2612.30184"
